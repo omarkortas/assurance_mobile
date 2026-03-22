@@ -1,5 +1,6 @@
 {
   "expo": {
+    "main": "App.js",
     "name": "assurance-app",
     "slug": "assurance-app",
     "version": "1.0.0",
@@ -19,7 +20,8 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.omar15farouk.assuranceapp"
     },
     "web": {
       "output": "static",
@@ -43,6 +45,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "da0b0f1c-d510-4120-95c5-d646c6185c8b"
+      }
     }
   }
 }
